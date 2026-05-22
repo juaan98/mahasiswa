@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistem Data Mahasiswa</title>
+
+    <!-- Menghubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Sistem Pengelolaan Data Mahasiswa</h1>
+        <p>Website sederhana menggunakan HTML dan CSS</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Form Input -->
+        <div class="card">
+            <h2>Tambah Data Mahasiswa</h2>
+
+            <form>
+                <input type="text" placeholder="Masukkan NIM" required>
+
+                <input type="text" placeholder="Masukkan Nama" required>
+
+                <input type="number" placeholder="Nilai Tugas" required>
+
+                <input type="number" placeholder="Nilai UTS" required>
+
+                <input type="number" placeholder="Nilai UAS" required>
+
+                <button type="submit">Simpan Data</button>
+            </form>
+        </div>
+
+        <!-- Tabel Data -->
+        <div class="card">
+            <h2>Data Mahasiswa</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>NIM</th>
+                        <th>Nama</th>
+                        <th>Tugas</th>
+                        <th>UTS</th>
+                        <th>UAS</th>
+                        <th>Nilai Akhir</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>F401125022</td>
+                        <td>Meysin Dunggio</td>
+                        <td>85</td>
+                        <td>80</td>
+                        <td>90</td>
+                        <td>86.50</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>F401125023</td>
+                        <td>GIO</td>
+                        <td>88</td>
+                        <td>84</td>
+                        <td>92</td>
+                        <td>89.20</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>F401125024</td>
+                        <td>Putri</td>
+                        <td>75</td>
+                        <td>70</td>
+                        <td>80</td>
+                        <td>76.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 Sistem Data Mahasiswa</p>
+    </div>
+
+</body>
+</html>
